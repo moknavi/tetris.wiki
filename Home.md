@@ -1,9 +1,9 @@
 Welcome to the tetris wiki!
 
-Controls:# 
-Rotate left: Up Arrow Key
-Rotate right: Down Arrow Key
-Move left: Left Arrow Key
-Move right: Right Arrow Key
-Skip falling: Space
+Controls:\n
+Rotate left: Up Arrow Key\n
+Rotate right: Down Arrow Key\n
+Move left: Left Arrow Key\n
+Move right: Right Arrow Key\n
+Skip falling: Space\n
 Quit game: Escape
