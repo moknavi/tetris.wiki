@@ -1,4 +1,4 @@
-Welcome to the tetris wiki!
+Welcome to the Tetris wiki!
 
 Controls:\
 Rotate left: Up Arrow Key\
